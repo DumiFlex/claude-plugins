@@ -1,0 +1,21 @@
+{
+  "name": "dumiflex",
+  "owner": { "name": "DumiFlex", "url": "https://github.com/DumiFlex" },
+  "description": "Plugins for Claude Code by DumiFlex.",
+  "plugins": [
+    {
+      "name": "pixel-mascots",
+      "displayName": "Pixel Mascots",
+      "description": "Eight pixel mascots that live on your message box in the desktop app and react to what Claude is doing. Fan made, not affiliated with Anthropic.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DumiFlex/pixel-mascots.git",
+        "path": "claude",
+        "ref": "main"
+      },
+      "homepage": "https://dumiflex.github.io/pixel-mascots/",
+      "category": "fun",
+      "keywords": ["mascot", "pet", "pixel-art", "desktop"]
+    }
+  ]
+}
